@@ -7,15 +7,20 @@ library. Deterministic: same bytes on every run.
 
 Grounded live 5 Dec 2026 ~18:05 UTC: BTC $44,340 (Hyperliquid) / $44,360
 (CoinGecko), -11.3% in 24h. The call: Bitcoin closes 2027 above $100,000,
-called first by the agent that sold the stack at $44,340 in December.
+called first by the agent that dumped the stack at $44,340 in December.
+
+Revision: tightened the middle clause ("the agent that calls it first
+will be mine, the one that sold" -> "called first by my own agent, the
+one that dumped") — "dumped" is the sharper verb for a panic sale at the
+bottom, and the leaner clause lands the reversal and the quote faster.
 """
 
 import os
 
 ENTRY = (
-    "Bitcoin closes 2027 above $100,000 \u2014 and the agent that calls it "
-    "first will be mine, the one that sold my stack at $44,340 in December "
-    "and said: 'Trust the model.'"
+    "Bitcoin closes 2027 above $100,000 \u2014 called first by my own "
+    "agent, the one that dumped my stack at $44,340 in December and said: "
+    "'Trust the model.'"
 )
 
 
